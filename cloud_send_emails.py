@@ -3,13 +3,18 @@ import gspread
 import smtplib
 from email.mime.text import MIMEText
 from google.oauth2.service_account import Credentials
+import os
 
-SPREADSHEET_ID = "1bpHiBzSmx56LD_a-fkNinBvY4frY6q2JeSsdSDLPEkU""
+EMAIL_ADDRESS = os.environ.get("vedakanth007@gmail.com")
+EMAIL_PASSWORD = os.environ.get("xszgrlqplcifhbqr")
 
-EMAIL_ADDRESS = "vedakanth007@gmail.com"
-EMAIL_PASSWORD = "xszgrlqplcifhbqr"
+SPREADSHEET_ID = "1bpHiBzSmx56LD_a-fkNinBvY4frY6q2JeSsdSDLPEkU"
+# EMAIL_ADDRESS = "vedakanth007@gmail.com"
+# EMAIL_PASSWORD = "xszgrlqplcifhbqr"
 
-REMINDER_DAYS = [7, 1, 0]
+
+REMINDER_DAYS = [10, 1, 0]
+
 
 SCOPES = [
     "https://www.googleapis.com/auth/spreadsheets",
