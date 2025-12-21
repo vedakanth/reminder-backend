@@ -13,7 +13,7 @@ SPREADSHEET_ID = "1bpHiBzSmx56LD_a-fkNinBvY4frY6q2JeSsdSDLPEkU"
 # EMAIL_PASSWORD = "xszgrlqplcifhbqr"
 
 
-REMINDER_DAYS = [10, 1, 0]
+REMINDER_DAYS = [9, 1, 0]
 
 
 SCOPES = [
@@ -73,7 +73,7 @@ for index, row in enumerate(rows, start=2):
 
             send_email(
                 row["Email"],
-                f"Reminder: {row['Task']}",
+                f"Reminder: {row["Task"]}",
                 html
             )
 
