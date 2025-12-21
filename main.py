@@ -7,7 +7,7 @@ from google.oauth2.service_account import Credentials
 app = FastAPI()
 
 # 🔴 PUT YOUR REAL SHEET ID HERE
-SPREADSHEET_ID = "https://docs.google.com/spreadsheets/d/1bpHiBzSmx56LD_a-fkNinBvY4frY6q2JeSsdSDLPEkU/edit?gid=0#gid=0"
+SPREADSHEET_ID = "1bpHiBzSmx56LD_a-fkNinBvY4frY6q2JeSsdSDLPEkU"
 
 SCOPES = [
     "https://www.googleapis.com/auth/spreadsheets",
