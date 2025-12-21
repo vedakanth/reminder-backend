@@ -25,9 +25,7 @@ jobs:
 
       - name: Create credentials.json
         run: |
-          cat << 'EOF' > credentials.json
-          ${{ secrets.GOOGLE_CREDENTIALS }}
-          EOF
+          echo "${{ secrets.GOOGLE_CREDENTIALS_B64 }}" | base64 --decode > credentials.json
 
       - name: Run email job
         env:
