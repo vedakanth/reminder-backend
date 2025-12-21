@@ -25,7 +25,14 @@ jobs:
 
       - name: Create credentials.json
         run: |
-          echo "${{ secrets.GOOGLE_CREDENTIALS_B64 }}" | base64 --decode > credentials.json
+           python - <<'EOF'
+           import json, os
+           data = json.loads(os.environ["GOOGLE_CREDENTIALS_JSON"])
+           with open("credentials.json", "w") as f:
+                json.dump(data, f)
+           EOF
+        env:
+          GOOGLE_CREDENTIALS_JSON: ${{ secrets.GOOGLE_CREDENTIALS_JSON }}
 
       - name: Run email job
         env:
